@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw_layer     
+    database: "{{ env_var('GCP_PROJECT') }}" 
+    
+    # The actual Dataset Name in BigQuery
+    schema: raw_layer     
+    
+    tables:
+      - name: ev_chargers

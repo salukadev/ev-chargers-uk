@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_chargers
+    description: "Cleaned version of TfL EV chargers data"
+    columns:
+      - name: charger_id
+        description: "Primary key"
+        tests:
+          - unique
+          - not_null
+
+      - name: latitude
+        tests:
+          - not_null
+
+      - name: longitude
+        tests:
+          - not_null
+
+      - name: operator_name
+        tests:
+          - not_null

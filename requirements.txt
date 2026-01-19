@@ -1,0 +1,8 @@
+apache-airflow-providers-google
+google-cloud-storage
+google-cloud-bigquery
+dbt-bigquery
+requests
+pandas
+pandas-gbq
+google-cloud-pubsub

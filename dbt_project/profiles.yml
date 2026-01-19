@@ -1,0 +1,13 @@
+# dbt_project/profiles.yml
+
+ev_charging_profile: 
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      keyfile: /opt/airflow/secrets/gcp-key.json
+      project: "{{ env_var('GCP_PROJECT') }}"
+      dataset: dbt_prod
+      threads: 4
+      location: US
